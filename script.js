@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", function() {
         localStorage.setItem("currentUser", JSON.stringify(validUser));
 
         setTimeout(() => {
-          window.location.href = "login.html";
+          window.location.href = "index.html";
         }, 2000);
       } else {
         loginNotification.style.color = "red";
@@ -75,3 +75,4 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   }
 });
+
